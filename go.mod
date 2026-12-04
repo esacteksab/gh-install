@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	github.com/adrg/xdg v0.5.3
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/log v1.0.1
 	github.com/esacteksab/httpcache v0.6.1
 	github.com/fatih/color v1.19.0
 	github.com/google/go-github/v80 v80.0.0
