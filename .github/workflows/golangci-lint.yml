@@ -27,4 +27,4 @@ jobs:
   golangci-reusable:
     uses: esacteksab/.github/.github/workflows/golangci-lint.yml@625ea70f7cdfcf65e7470b8be58edfdc2836ccbf # v0.89.3
     with:
-      golangci-version: v2.15.0
+      golangci-version: v2.16.0
